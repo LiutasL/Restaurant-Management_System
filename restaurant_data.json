@@ -1,0 +1,28 @@
+{
+    "menu_items": {
+        "asdddd": 3.0,
+        "PIZZA": 5.0
+    },
+    "saved_customers": [
+        {
+            "name": "CUSTOMER #1",
+            "items_simple": {
+                "PIZZA": 1
+            }
+        }
+    ],
+    "workers": [
+        {
+            "name": "asd",
+            "pay": 2.0
+        }
+    ],
+    "ledger_entries": [
+        {
+            "name": "CUSTOMER #2",
+            "amount": 3.0,
+            "time": "2026-04-19 18:46"
+        }
+    ],
+    "customer_count": 3
+}
