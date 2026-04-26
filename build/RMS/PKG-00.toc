@@ -1,0 +1,58 @@
+('C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+ 'semestras\\Restaurant Management System\\build\\RMS\\RMS.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+   'semestras\\Restaurant Management System\\build\\RMS\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+   'semestras\\Restaurant Management System\\build\\RMS\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+   'semestras\\Restaurant Management '
+   'System\\build\\RMS\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+   'semestras\\Restaurant Management '
+   'System\\build\\RMS\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+   'semestras\\Restaurant Management '
+   'System\\build\\RMS\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+   'semestras\\Restaurant Management '
+   'System\\build\\RMS\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\liuta\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\liuta\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('RMS',
+   'C:\\Users\\liuta\\My Drive\\Univeras\\Programavimas\\II '
+   'semestras\\Restaurant Management System\\RMS.py',
+   'PYSOURCE')],
+ 'python312.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
